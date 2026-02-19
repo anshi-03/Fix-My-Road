@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FixMyRoad Admin Login</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="admin_login.js"></script>
+    <style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-gradient-to-br from-background-light to-[#f0eadd] dark:from-background-dark dark:to-[#2a2417] font-display">
+    <div class="flex min-h-screen flex-col">
+        <header class="border-b border-white/10 dark:border-black/10">
+            <div class="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-foreground-light dark:text-foreground-dark">FixMyRoad</h1>
+                </div>
+            </div>
+        </header>
+        <main class="flex flex-1 items-center justify-center py-12 sm:px-6 lg:px-8">
+            <div class="w-full max-w-md space-y-8">
+                <div class="rounded-xl bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-sm p-8 shadow-lg">
+                    <div class="text-center">
+                        <h2 class="text-3xl font-bold tracking-tight text-foreground-light dark:text-foreground-dark">
+                            Admin Login</h2>
+                        <p class="mt-2 text-sm text-subtle-light dark:text-subtle-dark">
+                            Access the road maintenance dashboard
+                        </p>
+                    </div>
+                    <form action="#" class="mt-8 space-y-6" method="POST">
+                        <div class="space-y-4 rounded-md">
+                            <div>
+                                <label class="sr-only" for="email-address">Username or Email</label>
+                                <input autocomplete="email"
+                                    class="relative block w-full appearance-none rounded-lg border-0 bg-input-light dark:bg-input-dark px-3 py-3 text-foreground-light dark:text-foreground-dark placeholder-subtle-light dark:placeholder-subtle-dark focus:z-10 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm"
+                                    id="email-address" name="email" placeholder="Username or Email" required=""
+                                    type="email" />
+                            </div>
+                            <div>
+                                <label class="sr-only" for="password">Password</label>
+                                <input autocomplete="current-password"
+                                    class="relative block w-full appearance-none rounded-lg border-0 bg-input-light dark:bg-input-dark px-3 py-3 text-foreground-light dark:text-foreground-dark placeholder-subtle-light dark:placeholder-subtle-dark focus:z-10 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm"
+                                    id="password" name="password" placeholder="Password" required="" type="password" />
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-end">
+                            <div class="text-sm">
+                                <a class="font-medium text-primary hover:text-primary/80" href="#">
+                                    Forgot your password?
+                                </a>
+                            </div>
+                        </div>
+                        <div>
+                            <button
+                                class="group relative flex w-full justify-center rounded-lg border border-transparent bg-primary py-3 px-4 text-sm font-semibold text-white hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark"
+                                type="submit">
+                                Login
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
